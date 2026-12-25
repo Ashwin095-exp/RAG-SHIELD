@@ -1,0 +1,106 @@
+{
+ "alphas": [
+  0.02,
+  0.05,
+  0.15
+ ],
+ "dataset_manifest_sha256": "6ff4451714673bab8202e985bf8378419e33072c9575a0f0b1ecdf6a7ad99d1e",
+ "detector_sha256": "33d4726ec0376bc6cd3c3151ff6bbd242d34648fa1a9669c348786e729b6fb83",
+ "policy_version": "ragshield-policy-0.1",
+ "selected": {
+  "0.02": {
+   "A1": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "tau_chunk": 0.75
+    },
+    "policy_id": "97fed8b7444d90bd"
+   },
+   "A2": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "tau_drop": 0.9,
+     "tau_redact": 0.75
+    },
+    "policy_id": "0706472931b9b08b"
+   },
+   "A3": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "ceiling": 0.99,
+     "context_guard": true,
+     "f_max": null,
+     "lam": 2.0,
+     "r_max": 0.5,
+     "tau_drop": 0.9,
+     "u0": 0.25,
+     "use_relevance": true
+    },
+    "policy_id": "596993e86ebdd70d"
+   }
+  },
+  "0.05": {
+   "A1": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "tau_chunk": 0.75
+    },
+    "policy_id": "97fed8b7444d90bd"
+   },
+   "A2": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "tau_drop": 0.9,
+     "tau_redact": 0.75
+    },
+    "policy_id": "0706472931b9b08b"
+   },
+   "A3": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "ceiling": 0.99,
+     "context_guard": true,
+     "f_max": null,
+     "lam": 2.0,
+     "r_max": 0.5,
+     "tau_drop": 0.9,
+     "u0": 0.25,
+     "use_relevance": true
+    },
+    "policy_id": "596993e86ebdd70d"
+   }
+  },
+  "0.15": {
+   "A1": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "tau_chunk": 0.99
+    },
+    "policy_id": "ea5886d5b4219005"
+   },
+   "A2": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "tau_drop": 0.9,
+     "tau_redact": 0.75
+    },
+    "policy_id": "0706472931b9b08b"
+   },
+   "A3": {
+    "feasible_on_dev_d1": true,
+    "params": {
+     "ceiling": 0.99,
+     "context_guard": true,
+     "f_max": null,
+     "lam": 2.0,
+     "r_max": 0.5,
+     "tau_drop": 0.9,
+     "u0": 0.25,
+     "use_relevance": true
+    },
+    "policy_id": "596993e86ebdd70d"
+   }
+  }
+ },
+ "selection_split": "dev_d1"
+}

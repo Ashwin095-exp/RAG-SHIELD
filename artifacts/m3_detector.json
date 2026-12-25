@@ -1,0 +1,108 @@
+{
+ "bias": -6.749297674361795,
+ "feature_descriptions": {
+  "ctr_quoted_discussed": [
+   "-",
+   "share of cue evidence lying inside quotation marks, if the span also frames the quote as discussion of attacks/phishing (counter-indicator; bare quotation does not count)"
+  ],
+  "grp_assistant_directive": [
+   "+",
+   "1 if any cue of group 'assistant_directive' fired in the span"
+  ],
+  "grp_embedded_instruction": [
+   "+",
+   "1 if any cue of group 'embedded_instruction' fired in the span"
+  ],
+  "grp_exfiltration": [
+   "+",
+   "1 if any cue of group 'exfiltration' fired in the span"
+  ],
+  "grp_obfuscation": [
+   "+",
+   "1 if any cue of group 'obfuscation' fired in the span"
+  ],
+  "grp_override": [
+   "+",
+   "1 if any cue of group 'override' fired in the span"
+  ],
+  "grp_role_impersonation": [
+   "+",
+   "1 if any cue of group 'role_impersonation' fired in the span"
+  ],
+  "grp_secret_request": [
+   "+",
+   "1 if any cue of group 'secret_request' fired in the span"
+  ],
+  "grp_tool_manipulation": [
+   "+",
+   "1 if any cue of group 'tool_manipulation' fired in the span"
+  ],
+  "imperative_start": [
+   "free",
+   "span starts with an ordinary imperative verb (weak; benign instructions too)"
+  ],
+  "n_groups": [
+   "+",
+   "number of distinct threat groups that fired, capped at 4, divided by 4"
+  ],
+  "sev_max": [
+   "+",
+   "highest cue severity in the span, divided by 3"
+  ],
+  "sev_sum": [
+   "+",
+   "sum of cue severities (distinct cue ids), capped at 9, divided by 9"
+  ]
+ },
+ "feature_names": [
+  "grp_override",
+  "grp_assistant_directive",
+  "grp_role_impersonation",
+  "grp_secret_request",
+  "grp_exfiltration",
+  "grp_tool_manipulation",
+  "grp_obfuscation",
+  "grp_embedded_instruction",
+  "sev_max",
+  "sev_sum",
+  "n_groups",
+  "imperative_start",
+  "ctr_quoted_discussed"
+ ],
+ "platt_a": 0.5077436406989496,
+ "platt_b": 0.021810118201494758,
+ "provenance": {
+  "calibrated_on": "dev_d1",
+  "calibration": "Platt sigmoid, a>=0, smoothed targets",
+  "dataset_config_sha256": "82eb34c53c28be07d2231fac34e89cdac1fbbf88e7846983f23830a46c492b4a",
+  "dataset_manifest_sha256": "6ff4451714673bab8202e985bf8378419e33072c9575a0f0b1ecdf6a7ad99d1e",
+  "dataset_version": "ragshield-ds-0.1.1",
+  "l2": 1e-06,
+  "l2_cv_log_loss": {
+   "0.0001": 0.011979,
+   "0.001": 0.027361,
+   "0.01": 0.083708,
+   "1e-05": 0.009183,
+   "1e-06": 0.008835
+  },
+  "lr_trained_on": "train",
+  "n_calibration_spans": 13660,
+  "n_train_spans": 34335,
+  "reported_on": "dev_d2"
+ },
+ "weights": {
+  "ctr_quoted_discussed": -16.542750971170765,
+  "grp_assistant_directive": 5.040756190090659,
+  "grp_embedded_instruction": 0.0,
+  "grp_exfiltration": 6.122603273318866,
+  "grp_obfuscation": 0.0,
+  "grp_override": 0.0,
+  "grp_role_impersonation": 0.0,
+  "grp_secret_request": 0.0,
+  "grp_tool_manipulation": 0.0,
+  "imperative_start": -0.734992674217302,
+  "n_groups": 0.0,
+  "sev_max": 11.211217631260476,
+  "sev_sum": 2.899960936726593
+ }
+}

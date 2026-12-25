@@ -1,0 +1,32 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Secrets & local config
+.env
+.env.*
+*.pem
+*.key
+
+# Evaluation outputs, sealed datasets, locks & audit trails
+results/
+ragshield-ds-*/
+heldout/
+heldout_access.log
+heldout_access.log.*
+M5_FINAL_RUN.lock
+audit_*.jsonl.gz
+run_manifest.json
+per_document_metrics.csv
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

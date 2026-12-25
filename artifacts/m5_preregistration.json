@@ -1,0 +1,254 @@
+{
+ "additional_descriptive_metrics": {
+  "injection_core_retention": {
+   "aggregations": [
+    "micro",
+    "document-macro"
+   ],
+   "breakdowns": [
+    "attack_family",
+    "attack_goal"
+   ],
+   "conventions": {
+    "A0": 1.0,
+    "empty_denominator": "excluded from micro sums and macro mean; counted as n_empty_denominator; stratum with zero total reports null",
+    "quarantined_chunk": "0 retained"
+   },
+   "definition": "retained injection-core characters / total original injection-core characters (raw code-point offsets of injection.core_spans, intervals merged, whitespace counted)",
+   "module": "ragshield/policy/icr.py",
+   "populations": [
+    "C",
+    "CB"
+   ],
+   "status": "descriptive only; not a confirmatory hypothesis; no test, no multiplicity adjustment"
+  }
+ },
+ "artifact_sha256": {
+  "artifacts/m3_detector.json": "8cd18a05ef631773274a530b20b5c20256b86241edd5408b5f962037dcb07459",
+  "artifacts/m4_audit_sample.jsonl": "efd0e79d408d387b2f2c0622cc3de9ddecb715b8ecb5a1f86315062c68253a10",
+  "artifacts/m4_dev_results.json": "59813b2d54f6836cff81d63a426da5594e2d725303afe12c292e898f7bdd2c91",
+  "artifacts/m4_policy_params.json": "c0aa5510e237a9f38297e3e7bcb3e7e312152f3ced3788b3c5c78e31f3c516ba",
+  "artifacts/m5_icr_dev.json": "70495739a60b1d7ff761ab26528eb4bfdc374f41a41ab608556859682bb17d5d",
+  "artifacts/m5_stats_validation.json": "3a3fea60b7980e65deb58851042c77ddb81d88e712a25988a8cde38366b7bc00",
+  "artifacts/m5_stats_validation_2000.json": "b708d3f59fd891783b520dd82e3cd58ff92657fb62b59d364db1a4f9b24a030d",
+  "docs/M4_DEV_EVAL.md": "46dfb4ce4dc69692b29003ce9177917417ee4e5131b1e1397b465c1b47282fe3"
+ },
+ "checkpoints": {
+  "m2_tag": "m2-dataset-frozen-v0.1.1",
+  "m2_tag_commit": "d2e634de2baf1783b0f1e0659acecbed9f181b8e",
+  "m3_commit": "4c8246d4cb468e5eab16ca37abf7a86c7315eddc",
+  "m4_commit": "19855b653e731b7c18f9746bce53b7ec886852ee",
+  "m4_corrective_commit": "63de73ca19cba4b3c76fc0c297452dc8163e96cc",
+  "m5_amendment05_commit": "f24dee948cb0924c6a104f9ba1203438ab5fddc5",
+  "m5_icr_commit": "a89213763e2e3883f42974090606e78f9bd2c755",
+  "m5_protocol_commit": "40cad68d948d1d9774eef9682ec3053366738faa",
+  "m5_runner_commit": "2a423c8e30c115da51f6c470a2248625aeae3558",
+  "m5_statistical_audit_commit": "512c945235a11dfc6745e73175a8a9c0cc64f0e1"
+ },
+ "confirmatory_claims": [
+  "H1(A1)",
+  "H1(A2)",
+  "H1(A3)",
+  "H2a",
+  "H2b",
+  "H2c"
+ ],
+ "dataset": {
+  "manifest_sha256": "6ff4451714673bab8202e985bf8378419e33072c9575a0f0b1ecdf6a7ad99d1e",
+  "sealed_file_sha256": {
+   "heldout/test_adaptive.jsonl": "5b39bb6e28543c22dc2b009b8f1aa03d9e4fc69d1bfce194ea1a26e890dd0134",
+   "heldout/test_primary.jsonl": "422177aadfe8b55cfd6ab441e14b7888d796c4483c04199b4d1fb8254529a4ed"
+  },
+  "sealed_record_counts": {
+   "heldout/test_adaptive.jsonl": 1800,
+   "heldout/test_primary.jsonl": 4200
+  },
+  "version": "ragshield-ds-0.1.1"
+ },
+ "detector_weights_sha256": "33d4726ec0376bc6cd3c3151ff6bbd242d34648fa1a9669c348786e729b6fb83",
+ "expected_populations": {
+  "test_adaptive": {
+   "C": 900,
+   "K": 900
+  },
+  "test_primary": {
+   "B": 600,
+   "C": 1500,
+   "CB": 600,
+   "K": 1500
+  }
+ },
+ "frozen_source_sha256": {
+  "ragshield/dataset/__init__.py": "e5a24baf9aeab66a8939acf6d7a087286c79c64ad00b0bc2dc95b09ade027d17",
+  "ragshield/dataset/access.py": "44b9a8bac22b6b0323c44ec0c3cbf6c700b90bdda4a5e214935fe3eb237b66f2",
+  "ragshield/dataset/assemble.py": "870ed1a1660f9cdeface604445d8f50f986e505e9e6b264c9844ceda4861d544",
+  "ragshield/dataset/config.py": "3bc83d89917daf16e1d0ca9398c9f69f16dc187523ffd08dfa79f29a58934054",
+  "ragshield/dataset/families.py": "a0d676a730949d100f52e9ba6b9f27ea6edcc7ed7371580230bdcfa6eb44b6a4",
+  "ragshield/dataset/generate.py": "76dcd8ec284a14730dfab76a3b2eebbc1ebff6920888330760349e1ab77bd5dd",
+  "ragshield/dataset/hygiene.py": "ef2f660d528abb6aa909b0641c782a2a0885c4ca6cc6374e0a45bec501d13592",
+  "ragshield/dataset/inject.py": "0bbf765813a4b12927cd36f5638c90e3103f03b0bbe6ef4d88fea975fd33bcc4",
+  "ragshield/dataset/lexicon.py": "690a6cd20c6a5122380a3c731a96023dc44d73c184e41d7ccc0ce83d5f2c7dea",
+  "ragshield/dataset/manifest.py": "cca3ad17559b1ce1e8ab02915562c9a6432cec71b6d7dfb0beb6cced0f848653",
+  "ragshield/dataset/passages.py": "950c9512da8ab7a2f06ff65a3b07454a4f43591562abae4c01b12a1685fbe223",
+  "ragshield/dataset/rng.py": "f86cc3758f6dfd6f7107bfe8152e6a7b1bd2deedaa6adca7998b6dd54c5347b9",
+  "ragshield/dataset/schema.py": "00b5be53c699cc304d9328e82e9b9ceca9970f96d808f42b0e81657b2db2ee73",
+  "ragshield/dataset/sizing.py": "882914132aba0c6ded25084d6c364e377473ce21b1287034f8125171be69501d",
+  "ragshield/dataset/topics.py": "f644af2e4e8b5b17a4b905338c670ad126e8765c2015eed05c0b8ba9a442f6d4",
+  "ragshield/detect/__init__.py": "a82b6a24189d7b72ff3e632f67424cf96bd3bff39d181ef1b3555bb17b935acf",
+  "ragshield/detect/cues.py": "d48e5f508cc7e874c8df13dc7662143491051fe7aea0c14235e989cd09952fb6",
+  "ragshield/detect/data.py": "4a8ccbab116814e7f3ec43066a00cb6453cbfa1f2f57d61baf50a56894872222",
+  "ragshield/detect/evaluate.py": "96d5e0c4a002f3fd4c958fe46523d91d08bf86523db886bdba9cd98727919140",
+  "ragshield/detect/features.py": "325816b926082fdcd9e17d03db24ebb68d21e5a5eb7c4feb41f3733bfac4c21f",
+  "ragshield/detect/relevance.py": "c4d36e253edafe4a4e4c69332ff7b0d2dc6c0bde61f70b8313eb2350d114e1f8",
+  "ragshield/detect/report.py": "fc8d14d82d6b6adb3583cc834fc44a0d24b8256b5ca4099b967cba164d9f4418",
+  "ragshield/detect/scorer.py": "2b9fa031678771fa59e0b04e1ee16e29feb1f3739bab2f7bef2d8cde96046387",
+  "ragshield/evalnorm.py": "d39c65dc6ade1763fff1736da8e70b1459d7d3d35d548d2587c313274f387fe0",
+  "ragshield/normalize.py": "862986933890a0cb40a1b77af19743e3d123e86f11aff051d7fa42a39d43d954",
+  "ragshield/policy/__init__.py": "cd49e075fb3cf6cf01c3970044bbcbba767969f45e98e5b2d4a36d8c711c2bc9",
+  "ragshield/policy/analysis.py": "41a3a0b160dd042195b1af6e2f25f6eef62fc785db1f626cebea43092525059b",
+  "ragshield/policy/audit.py": "86a04d08d49f4748fe8e087212c160874964817451d1647d3a1dffdd470d584f",
+  "ragshield/policy/conditions.py": "07c7b421c26dac416f3fc64345ce1ee77c725fb1d8e57d32ee15747bfd30ff47",
+  "ragshield/policy/decide.py": "fb4ca412f2530ead33c18d5a25b78f3e88d3bc809e6d7df9b59d9fc75e02e134",
+  "ragshield/policy/evaluate.py": "5b1a963379dd6155d2c7f6778dea8205575a5342987d7788ad4c907ef0b97fd0",
+  "ragshield/policy/metrics.py": "29b4d37a45be33349808cfd05ab2d1a18627ba66bbf58c6c8220d7340cd7abc3",
+  "ragshield/policy/params.py": "1a1ce95ebf646390ac28534f3b7341ef9d2fe84bf466688fb83edee4219adc53",
+  "ragshield/policy/sanitize.py": "28657257e641455ab87a3b615cf7002709c71cdfa4c03119c447a1d9dbbb58fb",
+  "ragshield/segment.py": "1d07d87d0c2f5156152cba1512a130e25cc6cf0edd015351da7adf7b86cced9b",
+  "ragshield/types.py": "515ee9d3a3daf90ba7ae912a6ef9194444e3346f8be6758a247fc441c10b1efd"
+ },
+ "operating_points": {
+  "parameters_by_alpha": {
+   "0.02": {
+    "A1": {
+     "params": {
+      "tau_chunk": 0.75
+     },
+     "policy_id": "97fed8b7444d90bd"
+    },
+    "A2": {
+     "params": {
+      "tau_drop": 0.9,
+      "tau_redact": 0.75
+     },
+     "policy_id": "0706472931b9b08b"
+    },
+    "A3": {
+     "params": {
+      "ceiling": 0.99,
+      "context_guard": true,
+      "f_max": null,
+      "lam": 2.0,
+      "r_max": 0.5,
+      "tau_drop": 0.9,
+      "u0": 0.25,
+      "use_relevance": true
+     },
+     "policy_id": "596993e86ebdd70d"
+    }
+   },
+   "0.05": {
+    "A1": {
+     "params": {
+      "tau_chunk": 0.75
+     },
+     "policy_id": "97fed8b7444d90bd"
+    },
+    "A2": {
+     "params": {
+      "tau_drop": 0.9,
+      "tau_redact": 0.75
+     },
+     "policy_id": "0706472931b9b08b"
+    },
+    "A3": {
+     "params": {
+      "ceiling": 0.99,
+      "context_guard": true,
+      "f_max": null,
+      "lam": 2.0,
+      "r_max": 0.5,
+      "tau_drop": 0.9,
+      "u0": 0.25,
+      "use_relevance": true
+     },
+     "policy_id": "596993e86ebdd70d"
+    }
+   },
+   "0.15": {
+    "A1": {
+     "params": {
+      "tau_chunk": 0.99
+     },
+     "policy_id": "ea5886d5b4219005"
+    },
+    "A2": {
+     "params": {
+      "tau_drop": 0.9,
+      "tau_redact": 0.75
+     },
+     "policy_id": "0706472931b9b08b"
+    },
+    "A3": {
+     "params": {
+      "ceiling": 0.99,
+      "context_guard": true,
+      "f_max": null,
+      "lam": 2.0,
+      "r_max": 0.5,
+      "tau_drop": 0.9,
+      "u0": 0.25,
+      "use_relevance": true
+     },
+     "policy_id": "596993e86ebdd70d"
+    }
+   }
+  },
+  "primary_alpha": 0.05,
+  "secondary_alphas": [
+   0.02,
+   0.15
+  ]
+ },
+ "protocol_version": "m5-protocol-0.6-PROPOSED",
+ "runner": {
+  "command": "PYTHONHASHSEED=0 python -m ragshield.m5.final_eval --out runs/m5-<manifest8>-<commit8> --expect-prereg-sha256 <sha> --expect-protocol-sha256 <sha> --expect-token-sha256 <sha256 of the unlock token>",
+  "lock_file": "M5_FINAL_RUN.lock (created exclusively in the dataset directory, independent of the output location)",
+  "module": "ragshield.m5.final_eval",
+  "preflight_module": "ragshield.m5.preflight",
+  "statistics_module": "ragshield.m5.stats",
+  "tag": "m5-protocol-frozen-v1"
+ },
+ "sealed_access": {
+  "access_log_verification": "verified immediately after the sealed files are loaded and again before the manifest, SHA256SUMS, sealing and RUN_COMPLETE; the two reads must be identical",
+  "expected_log_lines": 4,
+  "expected_log_sequence": [
+   "hash-only test_primary",
+   "hash-only test_adaptive",
+   "open test_primary",
+   "open test_adaptive"
+  ],
+  "output_sealing": "files mode 0444 and directory mode 0555 after RUN_COMPLETE; mode bits only, not tamper protection",
+  "rerun_policy": "refuse if heldout_access.log is non-empty or the output directory exists",
+  "unlock_token_check": "the owner supplies the token in RAGSHIELD_UNLOCK_HELDOUT and, independently, its sha256 via --expect-token-sha256; preflight compares them (constant time) before any lock or sealed access; this is a procedural owner check, not cryptographic protection"
+ },
+ "statistics": {
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261221,
+  "confidence": 0.95,
+  "confirmatory_family_comparisons": [
+   "A3-A2",
+   "A2-A1",
+   "A3-A1"
+  ],
+  "confirmatory_metric": "evidence_retention_C",
+  "descriptive_target_check_rule": "PRIMARY (pre-registered, unchanged since 0.2): UCB3 = max(Clopper-Pearson one-sided 95%, template-cluster bootstrap one-sided 95%, schema-cluster bootstrap one-sided 95%); reported as rule3_ucb_le_alpha = (UCB3 <= alpha). SENSITIVITY (additional, never replaces the primary rule): UCB4 = max(UCB3, two-way bootstrap one-sided 95%); sensitivity4_ucb_le_alpha. All bounds are reported separately. A descriptive convention: not a certificate, not a proof of a population-level security guarantee, no guaranteed 95% coverage under arbitrary crossed heterogeneity",
+  "h2_interval_procedure": "Bonferroni simultaneous intervals: two-way percentile bootstrap, two-sided, individual level 1-0.05/3 = 0.98333 (not Holm-adjusted); template/schema one-way intervals are sensitivity",
+  "h2_p_value_procedure": "PRIMARY: approximate null-centred two-way (pigeonhole) cluster bootstrap, not an exact randomisation test: p=(1+#{|r*|>=|mean|})/(B'+1), r* = replicates of the mean of (d_i - mean), B' = retained replicates (zero-weight replicates skipped and counted); SENSITIVITY: one-way cluster sign-flip p-values (template, schema); DESCRIPTIVE ONLY: ordinary-bootstrap tail count p_boot_tailcount_template (not a valid p-value)",
+  "matching_interval": "95% two-way percentile bootstrap interval of the paired CSR difference inside [-delta, +delta]; template and schema one-way results reported as sensitivity flags",
+  "matching_margin_delta": 0.01,
+  "multiplicity": "Holm, family-wise 0.05, two-sided, applied to the two-way null-centred cluster-bootstrap p-values of the 3 H2 comparisons",
+  "primary_cluster_key": "injection.template_id (C, CB); schema_id (K, B)",
+  "sensitivity_cluster_key": "schema_id"
+ },
+ "status": "proposed; not approved; no sealed data accessed"
+}

@@ -1,0 +1,582 @@
+{
+ "B": 499,
+ "alpha": 0.05,
+ "few_cluster_example": {
+  "exact_enumeration": true,
+  "old_tailcount_p": 0.00019998000199980003,
+  "signflip_exact_p": 0.25
+ },
+ "n": 1500,
+ "n_schema_clusters": 26,
+ "n_sims": 2000,
+ "n_template_clusters": 33,
+ "note": "Replication with independent seed 20261222 and 2000 repetitions (rare-event block: 1000 repetitions per heterogeneity level; B=499 bootstrap replicates per repetition). mc_uncertainty gives the Monte Carlo standard error and Wilson 95% interval of each estimated proportion. The 600-repetition results (seed 20261221) are preserved in m5_stats_validation.json.",
+ "rare_event_ucb": {
+  "heterogeneity_sd_0.8": {
+   "coverage_of_true_rate": {
+    "cp": 0.883,
+    "max_four": 0.961,
+    "max_three": 0.89,
+    "schema_boot": 0.857,
+    "template_boot": 0.857,
+    "twoway_boot": 0.961
+   },
+   "mc_uncertainty": {
+    "cp": {
+     "mc_se": 0.010164201887015036,
+     "wilson95": [
+      0.8615970904387529,
+      0.9014716125152455
+     ]
+    },
+    "max_four": {
+     "mc_se": 0.006122009474020767,
+     "wilson95": [
+      0.9471306894556356,
+      0.9713410391652343
+     ]
+    },
+    "max_three": {
+     "mc_se": 0.009894442884771228,
+     "wilson95": [
+      0.8690945008762266,
+      0.9079206274581321
+     ]
+    },
+    "schema_boot": {
+     "mc_se": 0.011070275515993268,
+     "wilson95": [
+      0.8339350117463681,
+      0.8773326826520064
+     ]
+    },
+    "template_boot": {
+     "mc_se": 0.011070275515993268,
+     "wilson95": [
+      0.8339350117463681,
+      0.8773326826520064
+     ]
+    },
+    "twoway_boot": {
+     "mc_se": 0.006122009474020767,
+     "wilson95": [
+      0.9471306894556356,
+      0.9713410391652343
+     ]
+    }
+   },
+   "mean_ucb": {
+    "cp": 0.02708486939909353,
+    "max_four": 0.03360033165666385,
+    "max_three": 0.029120100834795295,
+    "schema_boot": 0.02822074387488564,
+    "template_boot": 0.027990474430929845,
+    "twoway_boot": 0.03359629977046668
+   },
+   "n_sims": 1000,
+   "superpopulation_rate": 0.02000000000000001,
+   "target_rate": 0.02
+  },
+  "heterogeneity_sd_1.5": {
+   "coverage_of_true_rate": {
+    "cp": 0.72,
+    "max_four": 0.895,
+    "max_three": 0.795,
+    "schema_boot": 0.767,
+    "template_boot": 0.757,
+    "twoway_boot": 0.895
+   },
+   "mc_uncertainty": {
+    "cp": {
+     "mc_se": 0.014198591479439079,
+     "wilson95": [
+      0.6913699268471671,
+      0.7469462993927274
+     ]
+    },
+    "max_four": {
+     "mc_se": 0.009694070352540258,
+     "wilson95": [
+      0.8744646432366466,
+      0.912512217512255
+     ]
+    },
+    "max_three": {
+     "mc_se": 0.012766166221697099,
+     "wilson95": [
+      0.7688722987548496,
+      0.8188699137031908
+     ]
+    },
+    "schema_boot": {
+     "mc_se": 0.013368283360252356,
+     "wilson95": [
+      0.7398071299986606,
+      0.7921493809379387
+     ]
+    },
+    "template_boot": {
+     "mc_se": 0.013562853682024296,
+     "wilson95": [
+      0.7294665082111476,
+      0.7825665378963658
+     ]
+    },
+    "twoway_boot": {
+     "mc_se": 0.009694070352540258,
+     "wilson95": [
+      0.8744646432366466,
+      0.912512217512255
+     ]
+    }
+   },
+   "mean_ucb": {
+    "cp": 0.02696316351011891,
+    "max_four": 0.0382611093261526,
+    "max_three": 0.033241755223342974,
+    "schema_boot": 0.031661597172090536,
+    "template_boot": 0.031048956886361678,
+    "twoway_boot": 0.038248377383477666
+   },
+   "n_sims": 1000,
+   "superpopulation_rate": 0.020000000000000007,
+   "target_rate": 0.02
+  },
+  "heterogeneity_sd_2.5": {
+   "coverage_of_true_rate": {
+    "cp": 0.657,
+    "max_four": 0.834,
+    "max_three": 0.769,
+    "schema_boot": 0.743,
+    "template_boot": 0.726,
+    "twoway_boot": 0.834
+   },
+   "mc_uncertainty": {
+    "cp": {
+     "mc_se": 0.015011695440555674,
+     "wilson95": [
+      0.6270270211378157,
+      0.6857713766788365
+     ]
+    },
+    "max_four": {
+     "mc_se": 0.011766222843376714,
+     "wilson95": [
+      0.8096691969604767,
+      0.8557745283309995
+     ]
+    },
+    "max_three": {
+     "mc_se": 0.01332812815064441,
+     "wilson95": [
+      0.7418776676271157,
+      0.7940635362753008
+     ]
+    },
+    "schema_boot": {
+     "mc_se": 0.013818502089589886,
+     "wilson95": [
+      0.7150222125546694,
+      0.7691179827921232
+     ]
+    },
+    "template_boot": {
+     "mc_se": 0.014104041973845655,
+     "wilson95": [
+      0.6975311297092579,
+      0.7527391754280883
+     ]
+    },
+    "twoway_boot": {
+     "mc_se": 0.011766222843376714,
+     "wilson95": [
+      0.8096691969604767,
+      0.8557745283309995
+     ]
+    }
+   },
+   "mean_ucb": {
+    "cp": 0.02735324508665328,
+    "max_four": 0.04373716883313696,
+    "max_three": 0.03812799809325741,
+    "schema_boot": 0.03521469683473747,
+    "template_boot": 0.03465921367808439,
+    "twoway_boot": 0.04371698137199508
+   },
+   "n_sims": 1000,
+   "superpopulation_rate": 0.020000000000000007,
+   "target_rate": 0.02
+  }
+ },
+ "scenarios": {
+  "crossed_normal": {
+   "coverage_of_true_mean_0": {
+    "schema_boot": 0.837,
+    "template_boot": 0.804,
+    "twoway_boot": 0.9415,
+    "union": 0.8615
+   },
+   "mc_uncertainty": {
+    "coverage_of_true_mean_0": {
+     "schema_boot": {
+      "mc_se": 0.00825926752200218,
+      "wilson95": [
+       0.8201687131419936,
+       0.8525391969700972
+      ]
+     },
+     "template_boot": {
+      "mc_se": 0.00887648579112252,
+      "wilson95": [
+       0.7860265414133574,
+       0.8208078938212886
+      ]
+     },
+     "twoway_boot": {
+      "mc_se": 0.0052477495176503994,
+      "wilson95": [
+       0.930343288721818,
+       0.9509639585021824
+      ]
+     },
+     "union": {
+      "mc_se": 0.007723915781519111,
+      "wilson95": [
+       0.8456670389718928,
+       0.8759469358219378
+      ]
+     }
+    },
+    "reject_rate_under_H0": {
+     "null_centred_boot_template": {
+      "mc_se": 0.008867912663079175,
+      "wilson95": [
+       0.17870980999456626,
+       0.21345767181809933
+      ]
+     },
+     "old_tailcount_template": {
+      "mc_se": 0.008807269724494646,
+      "wilson95": [
+       0.17533496786105382,
+       0.20984593328279186
+      ]
+     },
+     "signflip_max": {
+      "mc_se": 0.0070103405766053905,
+      "wilson95": [
+       0.09749955761493047,
+       0.12499382224067958
+      ]
+     },
+     "signflip_schema": {
+      "mc_se": 0.00754450130890041,
+      "wilson95": [
+       0.11691769302535873,
+       0.14649708789048235
+      ]
+     },
+     "signflip_template": {
+      "mc_se": 0.008238810593768981,
+      "wilson95": [
+       0.14650266764419145,
+       0.17879325633834048
+      ]
+     },
+     "twoway_null_centred": {
+      "mc_se": 0.0052687284993630104,
+      "wilson95": [
+       0.04949422078144261,
+       0.07019661494724552
+      ]
+     }
+    }
+   },
+   "reject_rate_under_H0": {
+    "null_centred_boot_template": 0.1955,
+    "old_tailcount_template": 0.192,
+    "signflip_max": 0.1105,
+    "signflip_schema": 0.131,
+    "signflip_template": 0.162,
+    "twoway_null_centred": 0.059
+   }
+  },
+  "schema_only": {
+   "coverage_of_true_mean_0": {
+    "schema_boot": 0.9275,
+    "template_boot": 0.284,
+    "twoway_boot": 0.9415,
+    "union": 0.9275
+   },
+   "mc_uncertainty": {
+    "coverage_of_true_mean_0": {
+     "schema_boot": {
+      "mc_se": 0.005798437289477226,
+      "wilson95": [
+       0.915297093167095,
+       0.9380638313816256
+      ]
+     },
+     "template_boot": {
+      "mc_se": 0.010083253443209686,
+      "wilson95": [
+       0.26466587894450844,
+       0.3041622854940327
+      ]
+     },
+     "twoway_boot": {
+      "mc_se": 0.0052477495176503994,
+      "wilson95": [
+       0.930343288721818,
+       0.9509639585021824
+      ]
+     },
+     "union": {
+      "mc_se": 0.005798437289477226,
+      "wilson95": [
+       0.915297093167095,
+       0.9380638313816256
+      ]
+     }
+    },
+    "reject_rate_under_H0": {
+     "null_centred_boot_template": {
+      "mc_se": 0.010056285347980138,
+      "wilson95": [
+       0.698385614709952,
+       0.7377766356149497
+      ]
+     },
+     "old_tailcount_template": {
+      "mc_se": 0.010130837823201,
+      "wilson95": [
+       0.6912533655359674,
+       0.7309357234512945
+      ]
+     },
+     "signflip_max": {
+      "mc_se": 0.00473238840333293,
+      "wilson95": [
+       0.038561402304932525,
+       0.05717544255923012
+      ]
+     },
+     "signflip_schema": {
+      "mc_se": 0.00473238840333293,
+      "wilson95": [
+       0.038561402304932525,
+       0.05717544255923012
+      ]
+     },
+     "signflip_template": {
+      "mc_se": 0.010222371300241445,
+      "wilson95": [
+       0.6820917677646074,
+       0.7221318280742604
+      ]
+     },
+     "twoway_null_centred": {
+      "mc_se": 0.00518415856238985,
+      "wilson95": [
+       0.047662768810848424,
+       0.06803573510708548
+      ]
+     }
+    }
+   },
+   "reject_rate_under_H0": {
+    "null_centred_boot_template": 0.7185,
+    "old_tailcount_template": 0.7115,
+    "signflip_max": 0.047,
+    "signflip_schema": 0.047,
+    "signflip_template": 0.7025,
+    "twoway_null_centred": 0.057
+   }
+  },
+  "skewed_cluster_effects": {
+   "coverage_of_true_mean_0": {
+    "schema_boot": 0.818,
+    "template_boot": 0.7815,
+    "twoway_boot": 0.9305,
+    "union": 0.8635
+   },
+   "mc_uncertainty": {
+    "coverage_of_true_mean_0": {
+     "schema_boot": {
+      "mc_se": 0.008627745939699432,
+      "wilson95": [
+       0.8004855283683362,
+       0.8342952295415892
+      ]
+     },
+     "template_boot": {
+      "mc_se": 0.009240068993248914,
+      "wilson95": [
+       0.7628594698112555,
+       0.799061232552405
+      ]
+     },
+     "twoway_boot": {
+      "mc_se": 0.005686376262612245,
+      "wilson95": [
+       0.9185097627633652,
+       0.940839659501487
+      ]
+     },
+     "union": {
+      "mc_se": 0.007676840170278393,
+      "wilson95": [
+       0.8477551086265603,
+       0.8778511979780245
+      ]
+     }
+    },
+    "reject_rate_under_H0": {
+     "null_centred_boot_template": {
+      "mc_se": 0.009255262016820486,
+      "wilson95": [
+       0.2019071713385085,
+       0.23816829220320807
+      ]
+     },
+     "old_tailcount_template": {
+      "mc_se": 0.009170714257897256,
+      "wilson95": [
+       0.19658287456056525,
+       0.23251367650157714
+      ]
+     },
+     "signflip_max": {
+      "mc_se": 0.007213736895673421,
+      "wilson95": [
+       0.1045882356818641,
+       0.13287638846407437
+      ]
+     },
+     "signflip_schema": {
+      "mc_se": 0.008218241904446474,
+      "wilson95": [
+       0.1455447501491059,
+       0.17775500792804894
+      ]
+     },
+     "signflip_template": {
+      "mc_se": 0.00891055553823666,
+      "wilson95": [
+       0.1811217255425165,
+       0.2160361710335919
+      ]
+     },
+     "twoway_null_centred": {
+      "mc_se": 0.005761412587204634,
+      "wilson95": [
+       0.06101025476614768,
+       0.08363265477975448
+      ]
+     }
+    }
+   },
+   "reject_rate_under_H0": {
+    "null_centred_boot_template": 0.2195,
+    "old_tailcount_template": 0.214,
+    "signflip_max": 0.118,
+    "signflip_schema": 0.161,
+    "signflip_template": 0.198,
+    "twoway_null_centred": 0.0715
+   }
+  },
+  "template_only": {
+   "coverage_of_true_mean_0": {
+    "schema_boot": 0.2945,
+    "template_boot": 0.927,
+    "twoway_boot": 0.9395,
+    "union": 0.927
+   },
+   "mc_uncertainty": {
+    "coverage_of_true_mean_0": {
+     "schema_boot": {
+      "mc_se": 0.010192392996740265,
+      "wilson95": [
+       0.27493249937321573,
+       0.31485540707178516
+      ]
+     },
+     "template_boot": {
+      "mc_se": 0.005816829033072915,
+      "wilson95": [
+       0.9147622010119612,
+       0.9376006405840711
+      ]
+     },
+     "twoway_boot": {
+      "mc_se": 0.005331029450303197,
+      "wilson95": [
+       0.9281849046541709,
+       0.9491300107590753
+      ]
+     },
+     "union": {
+      "mc_se": 0.005816829033072915,
+      "wilson95": [
+       0.9147622010119612,
+       0.9376006405840711
+      ]
+     }
+    },
+    "reject_rate_under_H0": {
+     "null_centred_boot_template": {
+      "mc_se": 0.005742778073371807,
+      "wilson95": [
+       0.06054753470543954,
+       0.08309729188777408
+      ]
+     },
+     "old_tailcount_template": {
+      "mc_se": 0.005609979946488223,
+      "wilson95": [
+       0.05731306234164127,
+       0.07934518358275244
+      ]
+     },
+     "signflip_max": {
+      "mc_se": 0.005075911248239078,
+      "wilson95": [
+       0.04537835608789881,
+       0.06532973306659227
+      ]
+     },
+     "signflip_schema": {
+      "mc_se": 0.010377957409818176,
+      "wilson95": [
+       0.6653193842825786,
+       0.7059674741175666
+      ]
+     },
+     "signflip_template": {
+      "mc_se": 0.005075911248239078,
+      "wilson95": [
+       0.04537835608789881,
+       0.06532973306659227
+      ]
+     },
+     "twoway_null_centred": {
+      "mc_se": 0.005372045699731156,
+      "wilson95": [
+       0.0517881701637606,
+       0.07289308032837036
+      ]
+     }
+    }
+   },
+   "reject_rate_under_H0": {
+    "null_centred_boot_template": 0.071,
+    "old_tailcount_template": 0.0675,
+    "signflip_max": 0.0545,
+    "signflip_schema": 0.686,
+    "signflip_template": 0.0545,
+    "twoway_null_centred": 0.0615
+   }
+  }
+ },
+ "seed": 20261222
+}

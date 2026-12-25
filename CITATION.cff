@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or research snapshot, please cite it using the metadata below (DRAFT — replace placeholder fields before publishing)."
+type: software
+title: "RAGShield: An Explainable Security Layer Against Indirect Prompt Injection in RAG Systems"
+version: "0.0.1-m5-frozen"
+date-released: "2026-12-25"
+abstract: "Research prototype implementing explainable span-level detection, offset-based sanitization, hash-only audit logging, and a preregistered cluster-aware content-level evaluation protocol for indirect prompt injection in RAG systems. Frozen protocol tag: m5-protocol-frozen-v1 (commit 705541b15b22c0b890a315e64c6d728d016fe1ca)."
+keywords:
+  - prompt-injection
+  - retrieval-augmented-generation
+  - rag-security
+  - explainable-security
+  - sanitization
+authors:
+  - name: "TODO: Author Name"
+    # affiliation: "TODO: Institution"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+# repository-code: "https://github.com/TODO_OWNER/ragshield"
+# license: "TODO: Add chosen license (e.g., MIT or Apache-2.0) after owner approval"
