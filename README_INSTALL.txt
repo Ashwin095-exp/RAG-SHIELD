@@ -1,0 +1,1 @@
+Copy README.md to the repository root and copy the docs/assets/ directory into the existing docs/ directory. Then review the Research & Citation section and fill in any confirmed paper URL / author metadata before pushing.
